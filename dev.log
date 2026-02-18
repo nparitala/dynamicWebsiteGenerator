@@ -1,0 +1,32 @@
+
+> flexforge-studio@1.0.0 dev
+> next dev --hostname 127.0.0.1 --port 3001
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://127.0.0.1:3001
+- Network:       http://127.0.0.1:3001
+
+✓ Starting...
+✓ Ready in 1935ms
+ GET /login?next=%2Fstudio&role=admin 200 in 486ms (compile: 253ms, render: 233ms)
+ GET / 200 in 564ms (compile: 153ms, render: 411ms)
+ GET / 200 in 1085ms (compile: 92ms, render: 992ms)
+ GET / 200 in 231ms (compile: 12ms, render: 219ms)
+ GET /api/auth/session 200 in 225ms (compile: 168ms, render: 56ms)
+ GET /login?next=%2Fstudio%3Fbusiness%3Dretail%26template%3Dretail-lux&role=admin 200 in 78ms (compile: 9ms, render: 69ms)
+ POST /api/auth/login 200 in 326ms (compile: 260ms, render: 66ms)
+○ Compiling /studio ...
+ GET /studio?business=retail&template=retail-lux 200 in 4.5s (compile: 3.7s, proxy.ts: 19ms, render: 855ms)
+ POST /api/auth/login 200 in 45ms (compile: 15ms, render: 30ms)
+ GET /studio?business=retail&template=retail-lux 200 in 1198ms (compile: 381ms, proxy.ts: 420ms, render: 397ms)
+ GET /studio?business=retail&template=retail-lux 200 in 232ms (compile: 38ms, proxy.ts: 31ms, render: 163ms)
+ GET /studio?business=retail&template=retail-lux 200 in 201ms (compile: 41ms, proxy.ts: 30ms, render: 130ms)
+ GET /api/auth/session 200 in 23ms (compile: 6ms, render: 17ms)
+ GET /api/auth/session 200 in 46ms (compile: 8ms, render: 38ms)
+ GET /styles.css 404 in 1530ms (compile: 1164ms, render: 366ms)
+ GET /app.js 404 in 1540ms (compile: 1319ms, render: 221ms)
+ GET /styles.css 404 in 831ms (compile: 116ms, render: 715ms)
+ GET /styles.css 404 in 1428ms (compile: 162ms, render: 1266ms)
+ GET /styles.css 404 in 269ms (compile: 177ms, render: 92ms)
+ GET /app.js 404 in 282ms (compile: 106ms, render: 176ms)
+ GET /site/viksha-vastrams-mlsnvc9r?data=%7B%22version%22%3A1%2C%22createdAt%22%3A%222026-02-18T23%3A26%3A25.503Z%22%2C%22state%22%3A%7B%22businessType%22%3A%22retail%22%2C%22templateId%22%3A%22retail-lux%22%2C%22siteName%22%3A%22Viksha%20Vastrams%22%2C%22badge%22%3A%22Premium%20Retail%22%2C%22headline%22%3A%22A%20visual-first%20storefront%20for%20curated%20luxury%20shopping.%22%2C%22description%22%3A%22Highlight%20signature%20collections%2C%20concierge%20sessions%2C%20and%20private%20launches%20in%20an%20elegant%20website%20format.%22%2C%22ctaText%22%3A%22Explore%20Collections%22%2C%22note%22%3A%22Limited-edition%20accessories%20sourced%20from%20independent%20designers.%22%2C%22announcement%22%3A%22Private%20Preview%3A%20Members%20Only%20This%20Weekend%22%2C%22socialProof%22%3A%22As%20seen%20in%20Modern%20Retail%20Journal%22%2C%22contactEmail%22%3A%22concierge%40aurumgoods.com%22%2C%22phone%22%3A%22%2B1%20(310)%20555-0115%22%2C%22address%22%3A%2272%20Melrose%20Ave%2C%20Los%20Angeles%2C%20CA%22%2C%22heroImage%22%3A%22https%3A%2F%2Fimages.unsplash.com%2Fphoto-1481437156560-3205f6a55735%3Fauto%3Dformat%26fit%3Dcrop%26w%3D1600%26q%3D80%22%2C%22galleryImages%22%3A%5B%22https%3A%2F%2Fimages.unsplash.com%2Fphoto-1521572163474-6864f9cf17ab%3Fauto%3Dformat%26fit%3Dcrop%26w%3D900%26q%3D80%22%2C%22https%3A%2F%2Fimages.unsplash.com%2Fphoto-1495121605193-b116b5b9c5fe%3Fauto%3Dformat%26fit%3Dcrop%26w%3D900%26q%3D80%22%2C%22https%3A%2F%2Fimages.unsplash.com%2Fphoto-1524504388940-b1c1722653e1%3Fauto%3Dformat%26fit%3Dcrop%26w%3D900%26q%3D80%22%5D%2C%22menuItems%22%3A%5B%5D%2C%22collectionItems%22%3A%5B%7B%22id%22%3A%22c1%22%2C%22name%22%3A%22Silk%20Evening%20Dress%22%2C%22price%22%3A%22%24220%22%2C%22image%22%3A%22https%3A%2F%2Fimages.unsplash.com%2Fphoto-1496747611176-843222e1e57c%3Fauto%3Dformat%26fit%3Dcrop%26w%3D900%26q%3D80%22%7D%2C%7B%22id%22%3A%22c2%22%2C%22name%22%3A%22Signature%20Handbag%22%2C%22price%22%3A%22%24180%22%2C%22image%22%3A%22https%3A%2F%2Fimages.unsplash.com%2Fphoto-1584917865442-de89df76afd3%3Fauto%3Dformat%26fit%3Dcrop%26w%3D900%26q%3D80%22%7D%2C%7B%22id%22%3A%22c3%22%2C%22name%22%3A%22Diamond%20Heel%22%2C%22price%22%3A%22%24260%22%2C%22image%22%3A%22https%3A%2F%2Fimages.unsplash.com%2Fphoto-1543163521-1bf539c55dd2%3Fauto%3Dformat%26fit%3Dcrop%26w%3D900%26q%3D80%22%7D%5D%2C%22primaryColor%22%3A%22%231B2D3A%22%2C%22secondaryColor%22%3A%22%23D0E0EA%22%2C%22accentColor%22%3A%22%237E5F3B%22%2C%22fontTheme%22%3A%22elegant%22%2C%22heroLayout%22%3A%22centered%22%2C%22cardStyle%22%3A%22glass%22%2C%22showGallery%22%3Atrue%2C%22showTestimonials%22%3Atrue%2C%22features%22%3A%5B%22Curated%20collections%22%2C%22Event%20banners%22%2C%22Gift%20card%20section%22%2C%22VIP%20signup%22%2C%22Store%20appointments%22%5D%2C%22enabledFeatureMap%22%3A%7B%22Curated%20collections%22%3Atrue%2C%22Event%20banners%22%3Atrue%2C%22Gift%20card%20section%22%3Atrue%2C%22VIP%20signup%22%3Atrue%2C%22Store%20appointments%22%3Atrue%7D%7D%7D 200 in 1331ms (compile: 1117ms, render: 214ms)
