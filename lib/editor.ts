@@ -1,0 +1,31 @@
+import { EditorState, TemplateProfile } from "@/lib/types";
+
+export const toEditorState = (template: TemplateProfile): EditorState => ({
+  businessType: template.businessType,
+  templateId: template.id,
+  siteName: template.siteName,
+  badge: template.badge,
+  headline: template.headline,
+  description: template.description,
+  ctaText: template.ctaText,
+  note: template.note,
+  announcement: template.announcement,
+  socialProof: template.socialProof,
+  contactEmail: template.contactEmail,
+  phone: template.phone,
+  address: template.address,
+  heroImage: template.heroImage,
+  galleryImages: [...template.galleryImages],
+  menuItems: template.menuItems.map((item) => ({ ...item })),
+  collectionItems: template.collectionItems.map((item) => ({ ...item })),
+  primaryColor: template.primaryColor,
+  secondaryColor: template.secondaryColor,
+  accentColor: template.accentColor,
+  fontTheme: template.fontTheme,
+  heroLayout: template.heroLayout,
+  cardStyle: template.cardStyle,
+  showGallery: template.showGallery,
+  showTestimonials: template.showTestimonials,
+  features: template.features,
+  enabledFeatureMap: Object.fromEntries(template.features.map((feature) => [feature, true]))
+});
